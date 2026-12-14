@@ -1,0 +1,6 @@
+{
+  "name": "Mbuddy",
+  "description": "A friendly Kenyan AI chat companion that talks naturally in Sheng, Swahili, and English with Quick Modes for pictures, songs, letters, code, and videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
